@@ -206,3 +206,7 @@ OUTPUT
     <dd>This stands for Hyper Text Transfer Protocol</dd>
   </dl>
   ```
+
+  ### Tables
+
+  
